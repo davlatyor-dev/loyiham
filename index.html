@@ -2,10 +2,49 @@
 <html lang="uz">
 <head>
   <meta charset="UTF-8">
-  <title>Davlatyor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Davlatyor | Portfolio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f6fb; color: #1f2937; }
+    header { text-align: center; padding: 60px 20px; background: #2563eb; color: white; }
+    main { max-width: 700px; margin: auto; padding: 20px; }
+    section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 12px; }
+    button { padding: 10px 18px; border: 0; border-radius: 8px; cursor: pointer; }
+    .dark { background: #111827; color: #f3f4f6; }
+    .dark section { background: #1f2937; }
+  </style>
 </head>
 <body>
-  <h1>Salom, men Davlatyor!</h1>
-  <p>IT sohasi uchun.</p>
+  <header>
+    <h1>Salom, men Davlatyor!</h1>
+    <p>IT sohasini o'rganyapman</p>
+    <button id="tugma">Tungi / kunduzgi rejim</button>
+  </header>
+  <main>
+    <section>
+      <h2>Men haqimda</h2>
+      <p>Yangi narsalarni o'rganishga qiziqaman va IT jamoada tajriba orttirmoqchiman.</p>
+    </section>
+    <section>
+      <h2>O'rganayotganlarim</h2>
+      <ul>
+        <li>HTML, CSS va JavaScript asoslari</li>
+        <li>GitHub: commit, branch, pull request</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Loyihalarim</h2>
+      <p><a href="https://github.com/davlatyor-dev">GitHub profilim</a></p>
+    </section>
+    <section>
+      <h2>Aloqa</h2>
+      <p>Telegram: @username</p>
+    </section>
+  </main>
+  <script>
+    document.getElementById("tugma").onclick = function () {
+      document.body.classList.toggle("dark");
+    };
+  </script>
 </body>
 </html>
